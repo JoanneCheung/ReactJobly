@@ -1,0 +1,13 @@
+.Homepage {
+  padding-top: 5rem;
+}
+
+.Homepage h1 {
+  font-size: 4rem;
+  color: #1a1a1a;
+}
+
+.Homepage .lead {
+  font-size: 1.5rem;
+  color: #6c757d;
+}

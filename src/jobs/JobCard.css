@@ -1,0 +1,15 @@
+.JobCard {
+  margin-bottom: 1rem;
+}
+
+.JobCard .card-body {
+  position: relative;
+  padding-right: 120px;
+}
+
+.JobCard button {
+  position: absolute;
+  right: 1rem;
+  top: 50%;
+  transform: translateY(-50%);
+}

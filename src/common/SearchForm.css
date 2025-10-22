@@ -1,0 +1,13 @@
+.SearchForm {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.SearchForm .form-inline {
+  display: flex;
+  gap: 1rem;
+}
+
+.SearchForm input {
+  flex-grow: 1;
+}

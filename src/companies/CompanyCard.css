@@ -1,0 +1,15 @@
+.CompanyCard {
+  text-decoration: none;
+  color: inherit;
+  margin-bottom: 1rem;
+}
+
+.CompanyCard:hover {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.CompanyCard img {
+  max-width: 100px;
+  max-height: 50px;
+  object-fit: contain;
+}

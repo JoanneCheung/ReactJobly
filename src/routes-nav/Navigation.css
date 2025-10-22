@@ -1,0 +1,22 @@
+.Navigation {
+  background-color: #fff;
+  border-bottom: 2px solid rgba(0, 0, 0, 0.125);
+  margin-bottom: 2rem;
+}
+
+.Navigation .navbar-brand {
+  font-weight: bold;
+}
+
+.Navigation .nav-link {
+  color: rgba(0, 0, 0, 0.5);
+}
+
+.Navigation .nav-link:hover {
+  color: rgba(0, 0, 0, 0.75);
+}
+
+.Navigation .nav-link.active {
+  color: black;
+  font-weight: bold;
+}

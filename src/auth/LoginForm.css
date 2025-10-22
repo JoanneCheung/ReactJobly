@@ -1,0 +1,11 @@
+.LoginForm {
+  padding-top: 5rem;
+}
+
+.LoginForm .card-body {
+  padding: 2rem;
+}
+
+.LoginForm h2 {
+  text-align: center;
+}

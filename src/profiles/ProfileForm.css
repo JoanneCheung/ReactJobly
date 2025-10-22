@@ -1,0 +1,12 @@
+.ProfileForm {
+  padding-top: 5rem;
+}
+
+.ProfileForm .card-body {
+  padding: 2rem;
+}
+
+.ProfileForm h3 {
+  text-align: center;
+  margin-bottom: 2rem;
+}

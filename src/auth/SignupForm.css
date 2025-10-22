@@ -1,0 +1,11 @@
+.SignupForm {
+  padding-top: 5rem;
+}
+
+.SignupForm .card-body {
+  padding: 2rem;
+}
+
+.SignupForm h2 {
+  text-align: center;
+}
